@@ -1,0 +1,40 @@
+/* 
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: bisque;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(70, 102, 38);
+}
+
+.container .number {
+    font-size: 10rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.btns-container {
+    width: 20rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.increment, .decrement {
+    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    background-color: rgb(70, 102, 38);
+    color: white;
+    transition: all 0.3s ease-in-out;
+} */
